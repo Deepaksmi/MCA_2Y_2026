@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="text/css" href="style.css"?>
+
+<students>
+
+    <student>
+        <name>Arun</name>
+        <rollno>101</rollno>
+        <course>MCA</course>
+        <mark>85</mark>
+    </student>
+
+    <student>
+        <name>Priya</name>
+        <rollno>102</rollno>
+        <course>MCA</course>
+        <mark>90</mark>
+    </student>
+
+    <student>
+        <name>Karthik</name>
+        <rollno>103</rollno>
+        <course>MCA</course>
+        <mark>88</mark>
+    </student>
+
+</students>

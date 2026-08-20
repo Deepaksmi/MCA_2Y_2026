@@ -1,0 +1,40 @@
+students {
+    display: block;
+    width: 500px;
+    margin: 30px auto;
+    font-family: Arial;
+}
+
+student {
+    display: block;
+    background-color: lightblue;
+    border: 2px solid blue;
+    padding: 15px;
+    margin: 10px;
+}
+
+name {
+    display: block;
+    color: red;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+rollno, course, mark {
+    display: block;
+    color: black;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+rollno::before {
+    content: "Roll No: ";
+}
+
+course::before {
+    content: "Course: ";
+}
+
+mark::before {
+    content: "Mark: ";
+}

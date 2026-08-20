@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>India Image Map</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        img {
+            border: 3px solid black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>India - States and Union Territories</h1>
+
+    <p>Click on a state to view its name</p>
+
+    <img src="india-map.png"
+         alt="India Map"
+         usemap="#indiaMap"
+         width="1000">
+
+    <map name="indiaMap">
+
+        <!-- Jammu and Kashmir -->
+        <area shape="poly"
+              coords="180,10,390,10,430,90,350,145,280,130,220,100"
+              href="#"
+              onclick="showState('Jammu and Kashmir')">
+
+        <!-- Himachal Pradesh -->
+        <area shape="poly"
+              coords="285,140,390,135,420,190,350,220,290,195"
+              href="#"
+              onclick="showState('Himachal Pradesh')">
+
+        <!-- Punjab -->
+        <area shape="poly"
+              coords="260,180,330,175,350,220,300,245,255,220"
+              href="#"
+              onclick="showState('Punjab')">
+
+        <!-- Rajasthan -->
+        <area shape="poly"
+              coords="80,250,280,245,350,350,300,450,180,470,90,400"
+              href="#"
+              onclick="showState('Rajasthan')">
+
+        <!-- Haryana -->
+        <area shape="poly"
+              coords="260,225,350,220,360,275,300,290,270,270"
+              href="#"
+              onclick="showState('Haryana')">
+
+        <!-- Uttar Pradesh -->
+        <area shape="poly"
+              coords="350,280,580,300,610,390,500,430,360,390"
+              href="#"
+              onclick="showState('Uttar Pradesh')">
+
+        <!-- Gujarat -->
+        <area shape="poly"
+              coords="20,450,180,430,250,500,190,610,80,590,20,520"
+              href="#"
+              onclick="showState('Gujarat')">
+
+        <!-- Madhya Pradesh -->
+        <area shape="poly"
+              coords="280,430,500,400,570,500,470,580,300,540"
+              href="#"
+              onclick="showState('Madhya Pradesh')">
+
+        <!-- Maharashtra -->
+        <area shape="poly"
+              coords="190,570,430,550,500,670,390,760,230,700"
+              href="#"
+              onclick="showState('Maharashtra')">
+
+        <!-- Telangana -->
+        <area shape="poly"
+              coords="390,680,500,650,550,750,470,800,390,750"
+              href="#"
+              onclick="showState('Telangana')">
+
+        <!-- Andhra Pradesh -->
+        <area shape="poly"
+              coords="400,760,550,740,620,850,500,900,390,830"
+              href="#"
+              onclick="showState('Andhra Pradesh')">
+
+        <!-- Karnataka -->
+        <area shape="poly"
+              coords="220,730,390,720,400,880,300,930,220,850"
+              href="#"
+              onclick="showState('Karnataka')">
+
+        <!-- Tamil Nadu -->
+        <area shape="poly"
+              coords="300,880,450,870,500,1020,380,1080,300,980"
+              href="#"
+              onclick="showState('Tamil Nadu')">
+
+        <!-- Kerala -->
+        <area shape="poly"
+              coords="230,850,300,870,330,1030,280,1070,230,950"
+              href="#"
+              onclick="showState('Kerala')">
+
+        <!-- West Bengal -->
+        <area shape="poly"
+              coords="650,390,780,390,800,540,700,560,650,500"
+              href="#"
+              onclick="showState('West Bengal')">
+
+        <!-- Odisha -->
+        <area shape="poly"
+              coords="570,520,700,500,760,650,650,700,570,620"
+              href="#"
+              onclick="showState('Odisha')">
+
+        <!-- Bihar -->
+        <area shape="poly"
+              coords="580,300,700,320,730,400,620,430,570,380"
+              href="#"
+              onclick="showState('Bihar')">
+
+        <!-- Assam -->
+        <area shape="poly"
+              coords="800,300,950,320,930,390,800,370"
+              href="#"
+              onclick="showState('Assam')">
+
+        <!-- Sikkim -->
+        <area shape="circle"
+              coords="825,300,18"
+              href="#"
+              onclick="showState('Sikkim')">
+
+    </map>
+
+    <script>
+        function showState(state) {
+            alert("You clicked: " + state);
+        }
+    </script>
+
+</body>
+</html>
